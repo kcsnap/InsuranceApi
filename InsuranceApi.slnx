@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/InsuranceApi.Core/InsuranceApi.Core.csproj" />
+    <Project Path="src/InsuranceApi.Infrastructure/InsuranceApi.Infrastructure.csproj" />
+    <Project Path="src/InsuranceApi/InsuranceApi.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DeprecationScanner.Tests/DeprecationScanner.Tests.csproj" />
+    <Project Path="tests/InsuranceApi.Tests.Integration/InsuranceApi.Tests.Integration.csproj" />
+    <Project Path="tests/InsuranceApi.Tests.Unit/InsuranceApi.Tests.Unit.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/DeprecationScanner/DeprecationScanner.csproj" />
+  </Folder>
+</Solution>

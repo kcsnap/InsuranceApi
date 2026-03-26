@@ -1,0 +1,111 @@
+trigger:
+  - main
+
+pr:
+  branches:
+    include:
+      - main
+
+pool:
+  vmImage: ubuntu-latest
+
+variables:
+  buildConfiguration: Release
+
+stages:
+  - stage: Build
+    displayName: Build
+    jobs:
+      - job: Build
+        steps:
+          - task: UseDotNet@2
+            inputs:
+              packageType: sdk
+              version: 9.x
+
+          - script: dotnet restore InsuranceApi.sln
+            displayName: Restore
+
+          - script: dotnet build InsuranceApi.sln --no-restore --configuration $(buildConfiguration)
+            displayName: Build
+
+  - stage: Test
+    displayName: Test
+    dependsOn: Build
+    jobs:
+      - job: Test
+        steps:
+          - task: UseDotNet@2
+            inputs:
+              packageType: sdk
+              version: 9.x
+
+          - script: dotnet restore InsuranceApi.sln
+            displayName: Restore
+
+          - script: |
+              dotnet test InsuranceApi.sln \
+                --no-restore \
+                --configuration $(buildConfiguration) \
+                --logger trx \
+                --results-directory $(Agent.TempDirectory)/TestResults \
+                --collect:"XPlat Code Coverage"
+            displayName: Run Tests
+
+          - task: PublishTestResults@2
+            inputs:
+              testResultsFormat: VSTest
+              testResultsFiles: '$(Agent.TempDirectory)/TestResults/**/*.trx'
+
+  - stage: DeprecationScan
+    displayName: Scan for Deprecations
+    dependsOn: Test
+    condition: and(succeeded(), eq(variables['Build.Reason'], 'PullRequest'))
+    jobs:
+      - job: Scan
+        steps:
+          - task: UseDotNet@2
+            inputs:
+              packageType: sdk
+              version: 9.x
+
+          - script: dotnet restore InsuranceApi.sln
+            displayName: Restore
+
+          - script: |
+              dotnet run \
+                --project tools/DeprecationScanner/DeprecationScanner.csproj \
+                --configuration $(buildConfiguration) \
+                -- \
+                --repo-root "$(Build.SourcesDirectory)" \
+                --base-ref "origin/main" \
+                --recipients "$(DeprecationRecipients)" \
+                --email-provider acs
+            displayName: Run Deprecation Scanner
+            env:
+              ACS_CONNECTION_STRING: $(AcsConnectionString)
+              ACS_FROM_ADDRESS: $(AcsFromAddress)
+            continueOnError: true
+
+  - stage: Publish
+    displayName: Publish Artifacts
+    dependsOn: Test
+    condition: and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/main'))
+    jobs:
+      - job: Publish
+        steps:
+          - task: UseDotNet@2
+            inputs:
+              packageType: sdk
+              version: 9.x
+
+          - script: |
+              dotnet publish src/InsuranceApi/InsuranceApi.csproj \
+                --configuration $(buildConfiguration) \
+                --output $(Build.ArtifactStagingDirectory)/api
+            displayName: Publish Web API
+
+          - task: PublishBuildArtifacts@1
+            inputs:
+              pathToPublish: $(Build.ArtifactStagingDirectory)
+              artifactName: drop

@@ -1,0 +1,8 @@
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi\obj\Debug\net10.0\InsuranceApi.csproj.AssemblyReference.cache
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi\obj\Debug\net10.0\InsuranceApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi\obj\Debug\net10.0\InsuranceApi.AssemblyInfoInputs.cache
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi\obj\Debug\net10.0\InsuranceApi.AssemblyInfo.cs
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi\obj\Debug\net10.0\InsuranceApi.csproj.CoreCompileInputs.cache
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi\obj\Debug\net10.0\InsuranceApi.MvcApplicationPartsAssemblyInfo.cs
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi\obj\Debug\net10.0\InsuranceApi.MvcApplicationPartsAssemblyInfo.cache

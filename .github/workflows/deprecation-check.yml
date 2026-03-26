@@ -1,0 +1,48 @@
+name: Deprecation Check
+
+on:
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  build-and-scan:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '9.x'
+
+      - name: Restore
+        run: dotnet restore InsuranceApi.sln
+
+      - name: Build
+        run: dotnet build InsuranceApi.sln --no-restore --configuration Release
+
+      - name: Test
+        run: dotnet test InsuranceApi.sln --no-build --configuration Release --verbosity normal
+
+      - name: Run Deprecation Scanner
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_FROM: ${{ secrets.SMTP_FROM }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+        run: |
+          dotnet run \
+            --project tools/DeprecationScanner/DeprecationScanner.csproj \
+            --configuration Release \
+            -- \
+            --repo-root "${{ github.workspace }}" \
+            --base-ref "origin/main" \
+            --recipients "${{ secrets.DEPRECATION_RECIPIENTS }}" \
+            --email-provider smtp
+        continue-on-error: false

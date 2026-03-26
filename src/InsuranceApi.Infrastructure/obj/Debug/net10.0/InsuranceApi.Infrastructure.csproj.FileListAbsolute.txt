@@ -1,0 +1,15 @@
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi.Infrastructure\bin\Debug\net10.0\InsuranceApi.Infrastructure.deps.json
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi.Infrastructure\bin\Debug\net10.0\InsuranceApi.Infrastructure.dll
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi.Infrastructure\bin\Debug\net10.0\InsuranceApi.Infrastructure.pdb
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi.Infrastructure\bin\Debug\net10.0\InsuranceApi.Core.dll
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi.Infrastructure\bin\Debug\net10.0\InsuranceApi.Core.pdb
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi.Infrastructure\obj\Debug\net10.0\InsuranceApi.Infrastructure.csproj.AssemblyReference.cache
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi.Infrastructure\obj\Debug\net10.0\InsuranceApi.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi.Infrastructure\obj\Debug\net10.0\InsuranceApi.Infrastructure.AssemblyInfoInputs.cache
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi.Infrastructure\obj\Debug\net10.0\InsuranceApi.Infrastructure.AssemblyInfo.cs
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi.Infrastructure\obj\Debug\net10.0\InsuranceApi.Infrastructure.csproj.CoreCompileInputs.cache
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi.Infrastructure\obj\Debug\net10.0\Insuranc.857340EC.Up2Date
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi.Infrastructure\obj\Debug\net10.0\InsuranceApi.Infrastructure.dll
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi.Infrastructure\obj\Debug\net10.0\refint\InsuranceApi.Infrastructure.dll
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi.Infrastructure\obj\Debug\net10.0\InsuranceApi.Infrastructure.pdb
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi.Infrastructure\obj\Debug\net10.0\ref\InsuranceApi.Infrastructure.dll

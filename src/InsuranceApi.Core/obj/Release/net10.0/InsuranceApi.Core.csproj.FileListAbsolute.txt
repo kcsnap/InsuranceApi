@@ -1,0 +1,12 @@
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi.Core\bin\Release\net10.0\InsuranceApi.Core.deps.json
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi.Core\bin\Release\net10.0\InsuranceApi.Core.dll
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi.Core\bin\Release\net10.0\InsuranceApi.Core.pdb
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi.Core\obj\Release\net10.0\InsuranceApi.Core.csproj.AssemblyReference.cache
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi.Core\obj\Release\net10.0\InsuranceApi.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi.Core\obj\Release\net10.0\InsuranceApi.Core.AssemblyInfoInputs.cache
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi.Core\obj\Release\net10.0\InsuranceApi.Core.AssemblyInfo.cs
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi.Core\obj\Release\net10.0\InsuranceApi.Core.csproj.CoreCompileInputs.cache
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi.Core\obj\Release\net10.0\InsuranceApi.Core.dll
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi.Core\obj\Release\net10.0\refint\InsuranceApi.Core.dll
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi.Core\obj\Release\net10.0\InsuranceApi.Core.pdb
+C:\AI Prompts\APIDeprecationComms\InsuranceApi\src\InsuranceApi.Core\obj\Release\net10.0\ref\InsuranceApi.Core.dll

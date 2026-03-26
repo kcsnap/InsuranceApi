@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "xbeFUpA/1vE=",
+  "success": true,
+  "projectFilePath": "C:\\AI Prompts\\APIDeprecationComms\\InsuranceApi\\src\\InsuranceApi.Core\\InsuranceApi.Core.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\kcox\\.nuget\\packages\\fluentvalidation\\12.1.1\\fluentvalidation.12.1.1.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,5 @@
+{
+  "InsuranceApi.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\AI Prompts\\APIDeprecationComms\\InsuranceApi\\src\\InsuranceApi.Core",
+  "InsuranceApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\AI Prompts\\APIDeprecationComms\\InsuranceApi\\src\\InsuranceApi",
+  "InsuranceApi.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\AI Prompts\\APIDeprecationComms\\InsuranceApi\\src\\InsuranceApi.Infrastructure"
+}
