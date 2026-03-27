@@ -1,4 +1,5 @@
 using Asp.Versioning;
+using InsuranceApi.Attributes;
 using InsuranceApi.Authorization;
 using InsuranceApi.Core.Enums;
 using InsuranceApi.Core.Interfaces;
@@ -25,8 +26,12 @@ public class RenewalsController(IRenewalRepository repo, IAuditRepository audit)
         return renewal is null ? NotFound() : Ok(renewal);
     }
 
-    /// <summary>Get all renewals for a policy.</summary>
+    /// <summary>
+    /// [DEPRECATED] Get all renewals for a policy (unpaginated).
+    /// Use GET /api/v2/renewals/policy/{policyId} for the paginated version.
+    /// </summary>
     [HttpGet("policy/{policyId:guid}")]
+    [Deprecated("1.0", "Unpaginated list causes performance issues on high-volume policies. Migrate to the v2 paginated endpoint.", "/api/v2/renewals/policy/{policyId}", 2026, 9, 30)]
     [ProducesResponseType(typeof(IEnumerable<Renewal>), StatusCodes.Status200OK)]
     public async Task<IActionResult> GetByPolicy(Guid policyId, CancellationToken ct) =>
         Ok(await repo.GetByPolicyIdAsync(policyId, ct));
